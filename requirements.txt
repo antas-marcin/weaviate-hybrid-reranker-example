@@ -1,5 +1,5 @@
 weaviate-client==4.24.1
-datasets==4.1.0
+datasets==5.1.0
 uuid==1.30
-ipykernel==6.30.1
+ipykernel==7.4.0
 loguru==0.7.3
