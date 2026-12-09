@@ -10,7 +10,7 @@ services:
     - http
     - --write-timeout=600s
     - --read-timeout=600s
-    image: cr.weaviate.io/semitechnologies/weaviate:1.40.4
+    image: cr.weaviate.io/semitechnologies/weaviate:1.41.1
     ports:
     - 8080:8080
     - 50051:50051
@@ -25,6 +25,8 @@ services:
       PERSISTENCE_DATA_PATH: '/var/lib/weaviate'
       CLUSTER_HOSTNAME: 'weaviate-0'
       DEFAULT_VECTORIZER_MODULE: 'none'
+      DISK_USE_WARNING_PERCENTAGE: 100
+      DISK_USE_READONLY_PERCENTAGE: 100
       MODULES_CLIENT_TIMEOUT: '120s'
       ENABLE_MODULES: 'text2vec-ollama,text2vec-transformers,reranker-transformers,generative-ollama'
   t2v-transformers-baai-bge-m3-onnx:
